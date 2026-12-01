@@ -2,12 +2,12 @@
 class_name SceneManager extends Node
 
 #region constants
-const SETUP_INFO: String = 				"[Scenic] Setting up initial state"
-const SCENE_INSTANTIATED_INFO: String = "[Scenic] %s added"
-const SCENE_FREED_INFO: String = 		"[Scenic] %s removed"
-const FORCE_LOAD_INFO: String = 		"[Scenic] Force loaded %s"
-const FORCE_UNLOAD_INFO: String = 		"[Scenic] Force unloaded %s"
-const FORCE_UNLOAD_NOT_LOADED_WARNING = "[Scenic] Attempted to force unload %s when it was not loaded"
+const SETUP_INFO: String = 						"[Scenic] Setting up initial state"
+const SCENE_INSTANTIATED_INFO: String = 		"[Scenic] %s added"
+const SCENE_FREED_INFO: String = 				"[Scenic] %s removed"
+const FORCE_LOAD_INFO: String = 				"[Scenic] Force loaded %s"
+const FORCE_UNLOAD_INFO: String = 				"[Scenic] Force unloaded %s"
+const FORCE_UNLOAD_NOT_LOADED_WARNING: String = "[Scenic] Attempted to force unload %s when it was not loaded"
 
 #region exports
 @export var global: bool = true
